@@ -1,0 +1,19 @@
+/* Make the page fill the viewport */
+.home-page {
+  min-height: 100vh;              /* taller */
+  display: flex;
+  flex-direction: column;
+
+  /* background behavior */
+  background-repeat: no-repeat;
+  background-size: cover;         /* fill the screen */
+  background-position: center;
+  background-attachment: fixed;   
+  background-color: #252422;
+}
+
+/* Let the middle content grow and keep footer at the bottom */
+.home-content {
+  flex: 1;
+  padding: 2rem 0;             
+}

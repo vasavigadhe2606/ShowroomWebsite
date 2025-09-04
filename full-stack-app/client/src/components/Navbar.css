@@ -1,0 +1,102 @@
+/* Navbar.css */
+
+.navbar-custom {
+  background-color: #252422; /* Dark background */
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-custom .navbar-brand img {
+  height: 90px;
+  width: auto;
+}
+
+.navbar-custom .navbar-collapse {
+  display: flex;
+  justify-content: flex-end; 
+  width: 100%;
+}
+
+.navbar-custom .navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: auto;
+  margin-right: 80px; 
+}
+
+
+.navbar-custom .nav-link {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fffcf2;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link img {
+  height: 20px;
+  width: 20px;
+  margin-right: 8px;
+}
+
+.navbar-custom .nav-link.active {
+  color: #eb5e28; /* Active burnt orange */
+}
+
+.navbar-custom {
+  background-color: #252422;
+  padding: 0.5rem 1rem;
+  position: relative;
+}
+
+/* Brand logo */
+.navbar-custom .navbar-brand img {
+  height: 90px;
+  width: auto;
+}
+
+.navbar-custom .navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar-custom .nav-link {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fffcf2;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link img {
+  height: 22px;
+  width: 22px;
+  margin-right: 6px;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #eb5e28;
+}
+
+/* Profile icon  */
+.profile-icon {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+
+
+.profile-icon img {
+  height: 55px;
+  width: auto;
+  cursor: pointer;
+}
+

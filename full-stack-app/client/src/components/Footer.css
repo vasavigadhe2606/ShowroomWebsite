@@ -1,0 +1,66 @@
+/* Footer base styles */
+.footer {
+  background-color: #403d39;
+  color: #fffcf2;
+  padding: 1rem 1.5rem;  /* ⬅️ reduced from 2rem */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;  /* ⬅️ slightly reduced */
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* Brand Logo - Bigger */
+.footer-brand img.footer-logo {
+  width: 180px;   /* make logo bigger */
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer h4 {
+  color: #eb5e28;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.footer-links ul,
+.footer-auth ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-auth ul li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+}
+
+.footer a,
+.footer .nav-link {
+  text-decoration: none;
+  color: #ccc5b9;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover,
+.footer .nav-link:hover {
+  color: #eb5e28;
+}
+
+/* Footer Icons (Phone, Chat, FAQ, Login, Profile) */
+.footer-links img,
+.footer-auth img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
